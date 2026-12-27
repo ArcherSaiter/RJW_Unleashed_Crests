@@ -150,7 +150,7 @@
 		<defName>AppliedCrestOutline_Breeding</defName>
 		<label>Crest outline of Breeding</label>
 		<initialSeverity>1.0</initialSeverity>
-		<description>A crest of breedeing, makes the carrier's organs adapt to prioritize procreation.</description>
+		<description>A crest of breeding, makes the carrier's organs adapt to prioritize procreation.</description>
 		<defaultLabelColor>(255, 105, 180)</defaultLabelColor>
 		<descriptionHyperlinks>
 			<RecipeDef>InstallCrestOutline_Breeding</RecipeDef>

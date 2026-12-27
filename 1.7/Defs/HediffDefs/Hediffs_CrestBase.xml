@@ -137,7 +137,7 @@
 	<HediffDef ParentName="CrestBase">
 		<defName>AppliedCrestBase_Erudition</defName>
 		<label>Crest of Erudition</label>
-		<description>A crest of erudition, makes the carrier learn faster and more socially intellegent.</description>
+		<description>A crest of erudition, makes the carrier learn faster and more socially intelligent.</description>
 		<defaultLabelColor>(0, 255, 0)</defaultLabelColor>
 		<descriptionHyperlinks>
 			<RecipeDef>InstallCrestBase_Erudition</RecipeDef>
@@ -152,7 +152,7 @@
 				<statOffsets>
 					<SocialImpact>1</SocialImpact>
 					<GlobalLearningFactor>0.25</GlobalLearningFactor>
-					<LearningRateFactor>0.25</LearningRateFactor>
+					<LearningRateFactor MayRequire="Ludeon.RimWorld.Biotech">0.25</LearningRateFactor>
 				</statOffsets>
 			</li>
 		</stages>

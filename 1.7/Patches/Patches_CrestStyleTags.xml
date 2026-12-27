@@ -6,25 +6,16 @@
     <label>RJW Crests: enforce spawn of cosmetic crests</label>
     <operations>
 
-      <li Class="PatchOperationSequence">
+      <li Class="PatchOperationAdd">
         <success>Always</success>
-        <operations>
-          <li Class="PatchOperationTest">
-            <success>Invert</success>
-            <xpath>Defs/CultureDef/styleItemTags/li[tag='TattooRJWCrest']</xpath>
+        <xpath>Defs/CultureDef/styleItemTags[not(li[tag='TattooRJWCrest'])]</xpath>
+        <value>
+          <li>
+            <tag>TattooRJWCrest</tag>
+            <baseWeight>0.01</baseWeight>
+            <weightFactor>1</weightFactor>
           </li>
-          <li Class="PatchOperationInsert">
-            <order>Append</order>
-            <xpath>Defs/CultureDef/styleItemTags/li[last()]</xpath>
-            <value>
-              <li>
-                <tag>TattooRJWCrest</tag>
-                <baseWeight>0.01</baseWeight>
-                <weightFactor>1</weightFactor>
-              </li>
-            </value>
-          </li>
-        </operations>
+        </value>
       </li>
 
       <li Class="PatchOperationAdd">
@@ -41,25 +32,16 @@
         </value>
       </li>
 
-      <li Class="PatchOperationSequence">
+      <li Class="PatchOperationAdd">
         <success>Always</success>
-        <operations>
-          <li Class="PatchOperationTest">
-            <success>Invert</success>
-            <xpath>Defs/MemeDef/styleItemTags/li[tag='TattooRJWCrest']</xpath>
+        <xpath>Defs/MemeDef/styleItemTags[not(li[tag='TattooRJWCrest'])]</xpath>
+        <value>
+          <li>
+            <tag>TattooRJWCrest</tag>
+            <baseWeight>0.01</baseWeight>
+            <weightFactor>1</weightFactor>
           </li>
-          <li Class="PatchOperationInsert">
-            <order>Append</order>
-            <xpath>Defs/MemeDef/styleItemTags/li[last()]</xpath>
-            <value>
-              <li>
-                <tag>TattooRJWCrest</tag>
-                <baseWeight>0.01</baseWeight>
-                <weightFactor>1</weightFactor>
-              </li>
-            </value>
-          </li>
-        </operations>
+        </value>
       </li>
 
       <li Class="PatchOperationAdd">
